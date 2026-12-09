@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #09090b;
+    --panel: #111113;
+    --orange: #ff4b1f;
+    --text: #f5f5f5;
+    --muted: #a7a7aa;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(1120px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* Шапка сайта */
+
+header {
+    height: 68px;
+    background: #101012;
+    border-bottom: 1px solid #242427;
+    display: flex;
+    align-items: center;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 245px;
+}
+
+.brand-icon {
+    width: 32px;
+    height: 32px;
+    display: grid;
+    place-items: center;
+    border-radius: 7px;
+    background: var(--orange);
+    color: #111;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: .2px;
+    line-height: 1;
+}
+
+.brand-sub {
+    display: block;
+    color: var(--orange);
+    font-size: 8px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+/* Навигация */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    font-size: 12px;
+    color: #c8c8ca;
+}
+
+nav a {
+    padding: 25px 0 21px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--orange);
+    border-color: var(--orange);
+}
+
+/* Телефон */
+
+.phone {
+    text-align: right;
+    font-size: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.phone small {
+    display: block;
+    color: #888;
+    font-size: 9px;
+    font-weight: normal;
+    margin-top: 4px;
+}
+
+/* Кнопки */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 20px;
+    border: 1px solid #37373a;
+    border-radius: 5px;
+    font-size: 11px;
+    transition: .2s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+}
+
+/* Главный экран */
+
+.hero {
+    min-height: 450px;
+    padding: 36px 0 38px;
+    border-bottom: 1px solid #171719;
+
+    background: radial-gradient(
+        ellipse at 78% 48%,
+        #171719 0,
+        #0a0a0c 48%,
+        #09090b 75%
+    );
+}
+
+.eyebrow {
+    display: inline-block;
+    border: 1px solid #a63b20;
+    color: #ff7a45;
+    padding: 5px 9px;
+    border-radius: 3px;
+    font-size: 8px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+h1 {
+    margin: 0 0 12px;
+    max-width: 600px;
+    font-size: clamp(42px, 6vw, 58px);
+    line-height: .99;
+    letter-spacing: -1.8px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.lead {
+    max-width: 650px;
+    margin: 0 0 24px;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* Основной контент */
+
+main.content {
+    min-height: 420px;
+    padding: 55px 0 70px;
+    background: #111113;
+}
+
+.section-label {
+    color: var(--orange);
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+h2 {
+    margin: 10px 0 18px;
+    font-size: 32px;
+}
+
+p {
+    color: #b8b8bb;
+    line-height: 1.65;
+}
+
+/* Карточки */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 28px;
+}
+
+.card {
+    background: #19191c;
+    border: 1px solid #29292d;
+    border-radius: 8px;
+    padding: 22px;
+}
+
+.card h3 {
+    margin: 0 0 8px;
+    font-size: 17px;
+}
+
+.card p {
+    margin: 0;
+    font-size: 13px;
+}
+
+/* Форма записи */
+
+form {
+    max-width: 560px;
+    display: grid;
+    gap: 13px;
+    margin-top: 25px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    background: #1a1a1d;
+    border: 1px solid #39393d;
+    border-radius: 5px;
+    padding: 13px;
+    color: white;
+    font: inherit;
+}
+
+textarea {
+    min

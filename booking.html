@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Запись на ремонт в автосервис Горячий перец.">
+    <title>Горячий перец — Запись на ремонт</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-inner">
+
+        <a class="brand" href="index.html">
+            <span class="brand-icon">🔧</span>
+            <span>
+                <span class="brand-name">ГОРЯЧИЙ ПЕРЕЦ</span>
+                <span class="brand-sub">АВТОСЕРВИС • ЗАПЧАСТИ</span>
+            </span>
+        </a>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a href="services.html">Услуги</a>
+            <a href="about.html">О нас</a>
+        </nav>
+
+        <div class="phone">
+            +7 (800) 555-35-35
+            <small>Звонок бесплатный</small>
+        </div>
+
+        <a class="btn btn-primary header-cta" href="booking.html">
+            Записаться
+        </a>
+
+    </div>
+</header>
+
+<main class="content">
+    <div class="container">
+
+        <span class="section-label">Запись в автосервис</span>
+
+        <h2>Записаться на ремонт</h2>
+
+        <p>
+            Оставьте контактные данные и информацию
+            об автомобиле. Мы свяжемся с вами
+            для уточнения удобного времени.
+        </p>
+
+        <form onsubmit="event.preventDefault(); alert('Заявка заполнена. Для реальной отправки подключите серверную обработку формы.');">
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Ваше имя"
+                required
+            >
+
+            <input
+                type="tel"
+                name="phone"
+                placeholder="Номер телефона"
+                required
+            >
+
+            <input
+                type="text"
+                name="car"
+                placeholder="Марка и модель автомобиля"
+            >
+
+            <select name="service">
+                <option value="">Выберите услугу</option>
+                <option>Диагностика</option>
+                <option>Техническое обслуживание</option>
+                <option>Ремонт ходовой части</option>
+                <option>Другое</option>
+            </select>
+
+            <textarea
+                name="comment"
+                placeholder="Опишите проблему (необязательно)"
+            ></textarea>
+
+            <button class="btn btn-primary" type="submit">
+                Отправить заявку
+            </button>
+
+        </form>
+
+    </div>
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <span>© 2026 Горячий перец. Автосервис • Запчасти</span>
+        <span>+7 (800) 555-35-35</span>
+        <span><a href="index.html">На главную ↑</a></span>
+    </div>
+</footer>
+
+</body>
+</html>
